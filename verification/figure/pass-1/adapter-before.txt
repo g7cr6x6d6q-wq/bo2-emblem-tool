@@ -1,0 +1,124 @@
+import type { EmblemLayer, SolverQuality, SolverProgress, SolverResult } from '../types';
+import { MAX_LAYERS } from '../types';
+import type { PreparedShape } from './prepare';
+import { rgbToHsv255 } from './regions';
+import { createLayerId } from '../shapes/renderer';
+import { hsvToRgb } from '../shapes/color';
+
+interface SearchLayer {
+  name: string; tab: EmblemLayer['category']; x: number; y: number;
+  rotate: number; scalex: number; scaley: number;
+  hue: number; saturation: number; brightness: number; alpha: number;
+  sourceIndex?: number;
+  sceneRole?: EmblemLayer['sceneRole'];
+}
+
+export const SEARCH_SETTINGS = {
+  quick: { workRes: 48, timeBudgetMs: 5_000, clusters: 8, randomSeeds: 32 },
+  balanced: { workRes: 64, timeBudgetMs: 25_000, clusters: 12, randomSeeds: 80 },
+  thorough: { workRes: 112, timeBudgetMs: 50_000, clusters: 20, randomSeeds: 128 },
+  maximum: { workRes: 160, timeBudgetMs: 90_000, clusters: 24, randomSeeds: 192 },
+} as const;
+
+// Engine exports the older editor's linear-light HSV. This editor tints in sRGB.
+function convertLayer(layer: SearchLayer, zIndex: number): EmblemLayer {
+  const h = layer.hue * 6, i = Math.floor(h), f = h - i;
+  const v = layer.brightness, s = layer.saturation;
+  const p = v * (1 - s), q = v * (1 - f * s), t = v * (1 - (1 - f) * s);
+  const rgb = [[v,t,p], [q,v,p], [p,v,t], [p,q,v], [t,p,v], [v,p,q]][i % 6];
+  const encode = (c: number) => c <= 0.0031308 ? c * 12.92 : 1.055 * c ** (1 / 2.4) - 0.055;
+  const hsv = rgbToHsv255(...rgb.map((c) => encode(c) * 255) as [number, number, number]);
+  const fixed = Math.abs(Math.abs(layer.scalex) - layer.scaley) < 1e-6;
+  return {
+    id: createLayerId(), shapeName: layer.name, category: layer.tab,
+    x: layer.x, y: layer.y, rotation: layer.rotate,
+    scaleX: layer.scalex, scaleY: layer.scaley, scaleMode: fixed ? 'fixed' : 'free',
+    hue: hsv.h, saturation: hsv.s, brightness: hsv.v,
+    opacity: layer.alpha, outline: false, zIndex, ...(layer.sceneRole?{sceneRole:layer.sceneRole}:{}),
+  };
+}
+
+export async function solveSearch(
+  target: ImageData, shapes: PreparedShape[], quality: SolverQuality,
+  onProgress?: (p: SolverProgress) => void, cancel?: { cancelled: boolean },
+  initialLayers?: EmblemLayer[],
+  sceneRepair = true,
+): Promise<SolverResult> {
+  const started = performance.now();
+  if (!shapes.length) throw new Error('No catalog shapes are available.');
+  const settings = SEARCH_SETTINGS[quality];
+  const res = settings.workRes;
+  // Canvas downsamples premultiplied alpha, avoiding dark fringes on transparent art.
+  const full = document.createElement('canvas');
+  full.width = target.width; full.height = target.height;
+  full.getContext('2d')!.putImageData(target, 0, 0);
+  const small = document.createElement('canvas');
+  small.width = res; small.height = res;
+  small.getContext('2d')!.drawImage(full, 0, 0, res, res);
+  const pixels = small.getContext('2d')!.getImageData(0, 0, res, res).data;
+  const Tp = new Float32Array(res * res * 3), Ta = new Float32Array(res * res);
+  for (let i = 0; i < Ta.length; i++) {
+    Ta[i] = pixels[i * 4 + 3] / 255;
+    for (let c = 0; c < 3; c++) Tp[i * 3 + c] = pixels[i * 4 + c] / 255 * Ta[i];
+  }
+  const maskRes = 128;
+  const alpha = new Uint8Array(shapes.length * maskRes * maskRes);
+  const mask = document.createElement('canvas'); mask.width = maskRes; mask.height = maskRes;
+  const ctx = mask.getContext('2d', { willReadFrequently: true })!;
+  shapes.forEach((shape, index) => {
+    ctx.clearRect(0, 0, maskRes, maskRes);
+    ctx.drawImage(shape.baseCanvas, 0, 0, maskRes, maskRes);
+    const d = ctx.getImageData(0, 0, maskRes, maskRes).data;
+    for (let i = 0; i < maskRes * maskRes; i++) alpha[index * maskRes * maskRes + i] = d[i * 4 + 3];
+  });
+  const worker = new Worker(new URL('./search/worker.js', import.meta.url), { type: 'module' });
+  let cancelSent = false;
+  const timer = window.setInterval(() => {
+    if (cancel?.cancelled && !cancelSent) {
+      cancelSent = true; worker.postMessage({ type: 'cancel' });
+    }
+  }, 50);
+  try {
+    return await new Promise<SolverResult>((resolve, reject) => {
+      worker.onerror = (event) => reject(new Error(event.message || 'Shape search worker failed.'));
+      worker.onmessage = ({ data }) => {
+        if (data.type === 'ready') {
+          if (cancel?.cancelled) {
+            resolve({ layers: [], fidelity: 0, finalError: 1, elapsedMs: performance.now() - started });
+            return;
+          }
+          worker.postMessage({ type: 'solve', job: {
+            ...settings, layers: MAX_LAYERS, seed: 1, nonUniform: true,
+            allowFlip: true, refine: true, Tp, Ta,
+            groupRepair: quality==='maximum'||quality==='thorough',
+            sceneRepair,
+            initialLayers: initialLayers?.map(l => {
+              const [r,g,b]=hsvToRgb(l.hue,l.saturation,l.brightness);
+              return { name:l.shapeName,x:l.x,y:l.y,rotate:l.rotation,scalex:l.scaleX,
+                scaley:l.scaleMode==='fixed'?Math.abs(l.scaleX):l.scaleY,r,g,b,alpha:l.opacity,protected:!!l.protected,outline:l.outline,sceneRole:l.sceneRole };
+            }),
+          } }, [Tp.buffer, Ta.buffer]);
+        } else if (data.type === 'progress') {
+          const p = data.progress;
+          onProgress?.({ phase: p.phase, layer: p.layer, maxLayers: MAX_LAYERS,
+            bestError: 10 ** (-p.psnr / 10),
+            message: `${p.phase === 'match' ? `Matching details ${p.matched ?? 0}/${p.regions ?? '…'}` : p.phase === 'refine' ? 'Refining the layer stack' : p.phase==='joint' ? 'Rebuilding overlapping layers' : p.phase==='scene' ? 'Fitting single sky, ground and bush layers' : 'Searching shapes'} · ${p.layer}/${MAX_LAYERS} layers · ${((performance.now() - started) / 1000).toFixed(1)}s`,
+          });
+        } else if (data.type === 'error') reject(new Error(data.message));
+        else if (data.type === 'done') resolve({
+          layers: data.result.layers.map((layer: SearchLayer, zIndex: number) => {
+            const previous = layer.sourceIndex === undefined ? undefined : initialLayers?.[layer.sourceIndex];
+            // Preserve exact editor values, including outline and sub-grid poses.
+            return previous ? { ...previous, zIndex } : convertLayer(layer, zIndex);
+          }), fidelity: 0,
+          finalError: 10 ** (-data.result.psnr / 10), elapsedMs: performance.now() - started,
+          structureRefined: !!data.result.structureRefined,
+          sceneSimplified: !!data.result.sceneSimplified,
+        });
+      };
+      worker.postMessage({ type: 'init', alpha, res: maskRes, count: shapes.length,
+        names: shapes.map((s) => s.meta.name), tabs: shapes.map((s) => s.meta.category),
+      }, [alpha.buffer]);
+    });
+  } finally { clearInterval(timer); worker.terminate(); }
+}

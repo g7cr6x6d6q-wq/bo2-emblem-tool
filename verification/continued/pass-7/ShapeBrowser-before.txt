@@ -1,0 +1,103 @@
+import { useMemo, useState } from "react";
+import type { ShapeCategory, ShapeMeta } from "../types";
+import { allShapes, shapeUrl } from "../shapes/catalog";
+
+interface Props {
+  onPick: (shape: ShapeMeta) => void;
+  disabled?: boolean;
+}
+
+const TABS: { id: ShapeCategory; label: string }[] = [
+  { id: "tools", label: "TOOLS" },
+  { id: "type", label: "TYPE" },
+  { id: "emblems", label: "EMBLEMS" },
+  { id: "gear", label: "GEAR" },
+  { id: "ranks", label: "RANKS" },
+];
+
+/** Cap grid size so we never mount hundreds of <img> at once. */
+const PAGE = 48;
+
+export function ShapeBrowser({ onPick, disabled }: Props) {
+  const [tab, setTab] = useState<ShapeCategory>("tools");
+  const [q, setQ] = useState("");
+  const [page, setPage] = useState(0);
+
+  const filtered = useMemo(() => {
+    let s = allShapes().filter((x) => x.category === tab);
+    if (q.trim()) {
+      const qq = q.toLowerCase();
+      s = s.filter((x) => x.name.toLowerCase().includes(qq));
+    }
+    return s;
+  }, [tab, q]);
+
+  const list = filtered.slice(page * PAGE, page * PAGE + PAGE);
+  const pages = Math.max(1, Math.ceil(filtered.length / PAGE));
+
+  return (
+    <div className="shape-browser">
+      <div className="panel-title">Shapes</div>
+      <input
+        className="search"
+        placeholder="Search shapes…"
+        value={q}
+        onChange={(e) => {
+          setQ(e.target.value);
+          setPage(0);
+        }}
+      />
+      <div className="tabs">
+        {TABS.map((t) => (
+          <button
+            key={t.id}
+            type="button"
+            className={tab === t.id ? "active" : ""}
+            onClick={() => {
+              setTab(t.id);
+              setPage(0);
+            }}
+          >
+            {t.label}
+          </button>
+        ))}
+      </div>
+      <div className="shape-grid">
+        {list.map((s) => (
+          <button
+            key={s.id}
+            type="button"
+            className="shape-cell"
+            disabled={disabled}
+            title={s.name + (s.auto ? " (auto)" : "")}
+            onClick={() => onPick(s)}
+          >
+            <img src={shapeUrl(s)} alt="" loading="lazy" decoding="async" />
+            <span>{s.name}</span>
+          </button>
+        ))}
+      </div>
+      {pages > 1 && (
+        <div className="shape-pager">
+          <button
+            type="button"
+            disabled={page === 0}
+            onClick={() => setPage((p) => p - 1)}
+          >
+            ←
+          </button>
+          <span>
+            {page + 1}/{pages}
+          </span>
+          <button
+            type="button"
+            disabled={page >= pages - 1}
+            onClick={() => setPage((p) => p + 1)}
+          >
+            →
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}

@@ -1,0 +1,47 @@
+{
+  "layers": [
+    {
+      "name": "Igloo",
+      "tab": "tools",
+      "x": 173,
+      "y": 139,
+      "rotate": 157,
+      "hue": 0.3212,
+      "saturation": 0.9226,
+      "brightness": 0.5432,
+      "alpha": 0.6,
+      "scalex": -0.675,
+      "scaley": 0.725
+    },
+    {
+      "name": "Rock Shadow",
+      "tab": "tools",
+      "x": 112,
+      "y": 201,
+      "rotate": 80,
+      "hue": 0.3211,
+      "saturation": 0.9237,
+      "brightness": 0.5519,
+      "alpha": 0.45,
+      "scalex": -0.175,
+      "scaley": 0.1
+    },
+    {
+      "name": "Bike Ramp",
+      "tab": "tools",
+      "x": 161,
+      "y": 90,
+      "rotate": 354,
+      "hue": 0.3214,
+      "saturation": 0.9228,
+      "brightness": 0.5492,
+      "alpha": 0.45,
+      "scalex": 0.2,
+      "scaley": 0.05
+    }
+  ],
+  "psnr": 35.84010025392934,
+  "seed": 1,
+  "error": 0.0008457888871997072,
+  "elapsedMs": 378.84809999999993
+}

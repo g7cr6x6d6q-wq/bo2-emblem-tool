@@ -1,0 +1,30 @@
+[
+  {
+    "fixture": "heart",
+    "before": 0.0015069961501148295,
+    "after": 0.0015069961501148295,
+    "layers": 3,
+    "identical": true
+  },
+  {
+    "fixture": "letter",
+    "before": 0.003784394195608791,
+    "after": 0.003784394195608791,
+    "layers": 2,
+    "identical": true
+  },
+  {
+    "fixture": "logo",
+    "before": 0.00037507109231522425,
+    "after": 0.00037507109231522425,
+    "layers": 5,
+    "identical": true
+  },
+  {
+    "fixture": "opacity",
+    "before": 0.0008457888871997072,
+    "after": 0.0008457888871997072,
+    "layers": 3,
+    "identical": true
+  }
+]

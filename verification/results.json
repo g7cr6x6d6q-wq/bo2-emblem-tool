@@ -1,0 +1,175 @@
+[
+  {
+    "name": "heart",
+    "oldError": 0.046061720746942626,
+    "newError": 0.00000454478933510878,
+    "layers": [
+      {
+        "id": "Luhihsas2",
+        "shapeName": "Heart",
+        "category": "tools",
+        "x": 140,
+        "y": 160,
+        "rotation": 27,
+        "scaleX": 0.8,
+        "scaleY": 0.55,
+        "scaleMode": "free",
+        "hue": 0.9799634051911289,
+        "saturation": 0.8019719117087537,
+        "brightness": 0.860715095072349,
+        "opacity": 1,
+        "outline": false,
+        "zIndex": 0
+      },
+      {
+        "id": "Lohc4gnul",
+        "shapeName": "Rock Shadow",
+        "category": "tools",
+        "x": 233,
+        "y": 180,
+        "rotation": 267,
+        "scaleX": 0.125,
+        "scaleY": 0.075,
+        "scaleMode": "free",
+        "hue": 0.9799804799566437,
+        "saturation": 0.8018651146132176,
+        "brightness": 0.857006482000767,
+        "opacity": 1,
+        "outline": false,
+        "zIndex": 1
+      }
+    ],
+    "elapsedMs": 17638.899999976158
+  },
+  {
+    "name": "letter",
+    "oldError": 0.06678264551637843,
+    "newError": 0.003718127468630516,
+    "layers": [
+      {
+        "id": "Lhovwijnc",
+        "shapeName": "Letter R",
+        "category": "type",
+        "x": 146,
+        "y": 146,
+        "rotation": 315,
+        "scaleX": -0.8,
+        "scaleY": 0.925,
+        "scaleMode": "free",
+        "hue": 0.5606620468719403,
+        "saturation": 0.8000429549881288,
+        "brightness": 0.9027675832090392,
+        "opacity": 1,
+        "outline": false,
+        "zIndex": 0
+      }
+    ],
+    "elapsedMs": 17710.5
+  },
+  {
+    "name": "flat-logo",
+    "oldError": 0.006253839822102152,
+    "newError": 0.00042445547760783773,
+    "layers": [
+      {
+        "id": "Lvdm51vzj",
+        "shapeName": "Square Full",
+        "category": "tools",
+        "x": 153,
+        "y": 148,
+        "rotation": 357,
+        "scaleX": 1.675,
+        "scaleY": 1.375,
+        "scaleMode": "free",
+        "hue": 0.6001436125915233,
+        "saturation": 0.27094951924540944,
+        "brightness": 0.15213372571063175,
+        "opacity": 1,
+        "outline": false,
+        "zIndex": 0
+      },
+      {
+        "id": "L32kaxp12",
+        "shapeName": "Full Circle",
+        "category": "tools",
+        "x": 150,
+        "y": 150,
+        "rotation": 85,
+        "scaleX": 0.9,
+        "scaleY": 0.9,
+        "scaleMode": "fixed",
+        "hue": 0.10005141469129651,
+        "saturation": 0.9035366259477707,
+        "brightness": 0.9573932901362462,
+        "opacity": 1,
+        "outline": false,
+        "zIndex": 1
+      },
+      {
+        "id": "Lw3gr4ma6",
+        "shapeName": "Triangle Wide",
+        "category": "tools",
+        "x": 145,
+        "y": 160,
+        "rotation": 26,
+        "scaleX": 0.45,
+        "scaleY": 0.45,
+        "scaleMode": "fixed",
+        "hue": 0.5608426022209728,
+        "saturation": 0.9299255421218668,
+        "brightness": 0.816802728674629,
+        "opacity": 1,
+        "outline": false,
+        "zIndex": 2
+      },
+      {
+        "id": "L61fue6cj",
+        "shapeName": "Bomb Protector ",
+        "category": "emblems",
+        "x": 156,
+        "y": 109,
+        "rotation": 177,
+        "scaleX": 1.95,
+        "scaleY": 3.025,
+        "scaleMode": "free",
+        "hue": 0.09952224022078822,
+        "saturation": 0.0010843037537878505,
+        "brightness": 0.14909694955385908,
+        "opacity": 1,
+        "outline": false,
+        "zIndex": 3
+      }
+    ],
+    "elapsedMs": 25751
+  },
+  {
+    "name": "opacity",
+    "oldError": 0.004656459156480453,
+    "newError": 0.0010459078360995295,
+    "layers": [
+      {
+        "id": "Lzhzareg0",
+        "shapeName": "Igloo",
+        "category": "tools",
+        "x": 172,
+        "y": 139,
+        "rotation": 157,
+        "scaleX": -0.675,
+        "scaleY": 0.725,
+        "scaleMode": "free",
+        "hue": 0.30118927006341334,
+        "saturation": 0.7032135946615373,
+        "brightness": 0.7616786494289691,
+        "opacity": 0.6,
+        "outline": false,
+        "zIndex": 0
+      }
+    ],
+    "elapsedMs": 21433.09999999404
+  },
+  {
+    "name": "cancellation",
+    "elapsedMs": 270.7999999821186,
+    "layers": []
+  }
+]

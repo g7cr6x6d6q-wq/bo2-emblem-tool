@@ -1,0 +1,487 @@
+{
+  "baseline": {
+    "darkF1": 0.886983932643316,
+    "precision": 0.921180931744312,
+    "recall": 0.8552350427350427,
+    "weightedError": 0.019801847677903814,
+    "components": [
+      {
+        "id": 4,
+        "family": 5,
+        "size": 2994,
+        "recall": 1,
+        "boundaryF1": 1
+      },
+      {
+        "id": 50,
+        "family": 8,
+        "size": 33071,
+        "recall": 0.9989114329775332,
+        "boundaryF1": 0.8495092373280831
+      },
+      {
+        "id": 2797,
+        "family": 5,
+        "size": 324,
+        "recall": 1,
+        "boundaryF1": 1
+      },
+      {
+        "id": 11020,
+        "family": 0,
+        "size": 1364,
+        "recall": 0.7609970674486803
+      },
+      {
+        "id": 11165,
+        "family": 5,
+        "size": 322,
+        "recall": 0,
+        "boundaryF1": 0
+      },
+      {
+        "id": 11619,
+        "family": 1,
+        "size": 4461,
+        "recall": 0.7989240080699395
+      },
+      {
+        "id": 18201,
+        "family": 1,
+        "size": 2927,
+        "recall": 0.9682268534335498
+      },
+      {
+        "id": 18944,
+        "family": 5,
+        "size": 262,
+        "recall": 0,
+        "boundaryF1": 0
+      },
+      {
+        "id": 19709,
+        "family": 0,
+        "size": 163,
+        "recall": 1
+      },
+      {
+        "id": 20927,
+        "family": 0,
+        "size": 183,
+        "recall": 0.9836065573770492
+      },
+      {
+        "id": 22441,
+        "family": 0,
+        "size": 179,
+        "recall": 0.9553072625698324
+      },
+      {
+        "id": 23355,
+        "family": 0,
+        "size": 137,
+        "recall": 1
+      },
+      {
+        "id": 23412,
+        "family": 5,
+        "size": 258,
+        "recall": 0,
+        "boundaryF1": 0
+      },
+      {
+        "id": 27497,
+        "family": 0,
+        "size": 254,
+        "recall": 1
+      },
+      {
+        "id": 27768,
+        "family": 0,
+        "size": 123,
+        "recall": 1
+      },
+      {
+        "id": 28716,
+        "family": 0,
+        "size": 99,
+        "recall": 0.98989898989899
+      },
+      {
+        "id": 29626,
+        "family": 0,
+        "size": 212,
+        "recall": 0.8679245283018868
+      },
+      {
+        "id": 30842,
+        "family": 0,
+        "size": 219,
+        "recall": 1
+      },
+      {
+        "id": 31305,
+        "family": 1,
+        "size": 566,
+        "recall": 0.9982332155477032
+      },
+      {
+        "id": 32360,
+        "family": 0,
+        "size": 217,
+        "recall": 1
+      },
+      {
+        "id": 38019,
+        "family": 2,
+        "size": 63,
+        "recall": 0
+      },
+      {
+        "id": 38898,
+        "family": 14,
+        "size": 6745,
+        "recall": 0.9985174203113417,
+        "boundaryF1": 0.9320056087648834
+      },
+      {
+        "id": 41029,
+        "family": 1,
+        "size": 85,
+        "recall": 0
+      },
+      {
+        "id": 42945,
+        "family": 3,
+        "size": 5241,
+        "recall": 0.9967563442091204,
+        "boundaryF1": 0.9964412811387899
+      },
+      {
+        "id": 57927,
+        "family": 0,
+        "size": 177,
+        "recall": 1
+      },
+      {
+        "id": 58531,
+        "family": 8,
+        "size": 178,
+        "recall": 1,
+        "boundaryF1": 1
+      },
+      {
+        "id": 61643,
+        "family": 6,
+        "size": 15839,
+        "recall": 0.9983584822274133,
+        "boundaryF1": 0.8649214857599175
+      },
+      {
+        "id": 65050,
+        "family": 4,
+        "size": 1812,
+        "recall": 1,
+        "boundaryF1": 0.8073022312373225
+      },
+      {
+        "id": 65166,
+        "family": 1,
+        "size": 682,
+        "recall": 0.9501466275659824
+      },
+      {
+        "id": 71299,
+        "family": 14,
+        "size": 1081,
+        "recall": 0.061979648473635525,
+        "boundaryF1": 0.24742268041237114
+      },
+      {
+        "id": 71349,
+        "family": 0,
+        "size": 188,
+        "recall": 0.9361702127659575
+      },
+      {
+        "id": 72375,
+        "family": 4,
+        "size": 1224,
+        "recall": 0.9991830065359477,
+        "boundaryF1": 0.9730272867146043
+      },
+      {
+        "id": 72775,
+        "family": 3,
+        "size": 2218,
+        "recall": 1,
+        "boundaryF1": 0.824457593688363
+      },
+      {
+        "id": 72913,
+        "family": 1,
+        "size": 496,
+        "recall": 0.9959677419354839
+      },
+      {
+        "id": 76420,
+        "family": 4,
+        "size": 1653,
+        "recall": 0.984271022383545,
+        "boundaryF1": 0.8816899342314368
+      },
+      {
+        "id": 77713,
+        "family": 9,
+        "size": 869,
+        "recall": 1,
+        "boundaryF1": 1
+      }
+    ]
+  },
+  "candidate": {
+    "darkF1": 0.8868682846105578,
+    "precision": 0.9209314920119145,
+    "recall": 0.8552350427350427,
+    "weightedError": 0.019913077469470013,
+    "components": [
+      {
+        "id": 4,
+        "family": 5,
+        "size": 2994,
+        "recall": 1,
+        "boundaryF1": 1
+      },
+      {
+        "id": 50,
+        "family": 8,
+        "size": 33071,
+        "recall": 0.9989114329775332,
+        "boundaryF1": 0.8495092373280831
+      },
+      {
+        "id": 2797,
+        "family": 5,
+        "size": 324,
+        "recall": 1,
+        "boundaryF1": 1
+      },
+      {
+        "id": 11020,
+        "family": 0,
+        "size": 1364,
+        "recall": 0.7609970674486803
+      },
+      {
+        "id": 11165,
+        "family": 5,
+        "size": 322,
+        "recall": 0,
+        "boundaryF1": 0
+      },
+      {
+        "id": 11619,
+        "family": 1,
+        "size": 4461,
+        "recall": 0.7991481730553688
+      },
+      {
+        "id": 18201,
+        "family": 1,
+        "size": 2927,
+        "recall": 0.9682268534335498
+      },
+      {
+        "id": 18944,
+        "family": 5,
+        "size": 262,
+        "recall": 0,
+        "boundaryF1": 0
+      },
+      {
+        "id": 19709,
+        "family": 0,
+        "size": 163,
+        "recall": 1
+      },
+      {
+        "id": 20927,
+        "family": 0,
+        "size": 183,
+        "recall": 0.9836065573770492
+      },
+      {
+        "id": 22441,
+        "family": 0,
+        "size": 179,
+        "recall": 0.9553072625698324
+      },
+      {
+        "id": 23355,
+        "family": 0,
+        "size": 137,
+        "recall": 1
+      },
+      {
+        "id": 23412,
+        "family": 5,
+        "size": 258,
+        "recall": 0,
+        "boundaryF1": 0
+      },
+      {
+        "id": 27497,
+        "family": 0,
+        "size": 254,
+        "recall": 1
+      },
+      {
+        "id": 27768,
+        "family": 0,
+        "size": 123,
+        "recall": 1
+      },
+      {
+        "id": 28716,
+        "family": 0,
+        "size": 99,
+        "recall": 0.98989898989899
+      },
+      {
+        "id": 29626,
+        "family": 0,
+        "size": 212,
+        "recall": 0.8679245283018868
+      },
+      {
+        "id": 30842,
+        "family": 0,
+        "size": 219,
+        "recall": 1
+      },
+      {
+        "id": 31305,
+        "family": 1,
+        "size": 566,
+        "recall": 0.9982332155477032
+      },
+      {
+        "id": 32360,
+        "family": 0,
+        "size": 217,
+        "recall": 1
+      },
+      {
+        "id": 38019,
+        "family": 2,
+        "size": 63,
+        "recall": 0
+      },
+      {
+        "id": 38898,
+        "family": 14,
+        "size": 6745,
+        "recall": 0.9985174203113417,
+        "boundaryF1": 0.9320056087648834
+      },
+      {
+        "id": 41029,
+        "family": 1,
+        "size": 85,
+        "recall": 0
+      },
+      {
+        "id": 42945,
+        "family": 3,
+        "size": 5241,
+        "recall": 0.9967563442091204,
+        "boundaryF1": 0.9964412811387899
+      },
+      {
+        "id": 57927,
+        "family": 0,
+        "size": 177,
+        "recall": 1
+      },
+      {
+        "id": 58531,
+        "family": 8,
+        "size": 178,
+        "recall": 1,
+        "boundaryF1": 1
+      },
+      {
+        "id": 61643,
+        "family": 6,
+        "size": 15839,
+        "recall": 0.9983584822274133,
+        "boundaryF1": 0.8649587494572297
+      },
+      {
+        "id": 65050,
+        "family": 4,
+        "size": 1812,
+        "recall": 1,
+        "boundaryF1": 0.8073022312373225
+      },
+      {
+        "id": 65166,
+        "family": 1,
+        "size": 682,
+        "recall": 0.9501466275659824
+      },
+      {
+        "id": 71299,
+        "family": 14,
+        "size": 1081,
+        "recall": 0.056429232192414434,
+        "boundaryF1": 0.23651452282157678
+      },
+      {
+        "id": 71349,
+        "family": 0,
+        "size": 188,
+        "recall": 0.9361702127659575
+      },
+      {
+        "id": 72375,
+        "family": 4,
+        "size": 1224,
+        "recall": 0.9991830065359477,
+        "boundaryF1": 0.9730272867146043
+      },
+      {
+        "id": 72775,
+        "family": 3,
+        "size": 2218,
+        "recall": 1,
+        "boundaryF1": 0.824457593688363
+      },
+      {
+        "id": 72913,
+        "family": 1,
+        "size": 496,
+        "recall": 0.9959677419354839
+      },
+      {
+        "id": 76420,
+        "family": 4,
+        "size": 1653,
+        "recall": 0.984271022383545,
+        "boundaryF1": 0.8816899342314368
+      },
+      {
+        "id": 77713,
+        "family": 9,
+        "size": 869,
+        "recall": 1,
+        "boundaryF1": 1
+      }
+    ]
+  },
+  "gain": -0.00011564803275820879,
+  "regressions": [],
+  "keep": false,
+  "beforeError": 0.00961588630012847,
+  "afterError": 0.009624546661527742
+}

@@ -1,0 +1,204 @@
+[
+  {
+    "i": 17,
+    "name": "Square Full",
+    "errorCost": 0.00006670654876333136,
+    "darkCost": 0.0010352258404938697
+  },
+  {
+    "i": 1,
+    "name": "Bone",
+    "role": "figure-outline",
+    "errorCost": 0.00010401626724765127,
+    "darkCost": 0.03076124323006113
+  },
+  {
+    "i": 10,
+    "name": "Rectangle Medium",
+    "role": "sun-ray",
+    "errorCost": 0.00028799299414757583,
+    "darkCost": 0
+  },
+  {
+    "i": 9,
+    "name": "Rectangle Medium",
+    "role": "sun-ray",
+    "errorCost": 0.0003105852962535637,
+    "darkCost": 0
+  },
+  {
+    "i": 21,
+    "name": "Fedora",
+    "errorCost": 0.0003354757913623229,
+    "darkCost": 0.020343330336132892
+  },
+  {
+    "i": 7,
+    "name": "Rectangle Medium",
+    "role": "sun-ray",
+    "errorCost": 0.00035537876884928453,
+    "darkCost": 0
+  },
+  {
+    "i": 8,
+    "name": "Rectangle Medium",
+    "role": "sun-ray",
+    "errorCost": 0.00036266789696261237,
+    "darkCost": 0
+  },
+  {
+    "i": 30,
+    "name": "Fedora",
+    "errorCost": 0.00043491361442069866,
+    "darkCost": 0.01726864417769336
+  },
+  {
+    "i": 27,
+    "name": "Rock",
+    "errorCost": 0.00044200387884895005,
+    "darkCost": 0.02388247117541953
+  },
+  {
+    "i": 28,
+    "name": "Circle 02",
+    "errorCost": 0.0004717083173123946,
+    "darkCost": 0.03218460673669166
+  },
+  {
+    "i": 29,
+    "name": "Podium",
+    "errorCost": 0.00048152457601668107,
+    "darkCost": 0
+  },
+  {
+    "i": 25,
+    "name": "Letter E",
+    "errorCost": 0.0005269812123520814,
+    "darkCost": 0.02874465613475785
+  },
+  {
+    "i": 31,
+    "name": "Square Full",
+    "errorCost": 0.0005583851339211587,
+    "darkCost": 0
+  },
+  {
+    "i": 26,
+    "name": "Letter T",
+    "errorCost": 0.0005605729762030217,
+    "darkCost": 0.02326032598037664
+  },
+  {
+    "i": 16,
+    "name": "Five-seven Qualified",
+    "errorCost": 0.0005748595497430276,
+    "darkCost": 0
+  },
+  {
+    "i": 24,
+    "name": "Letter E",
+    "errorCost": 0.0006076132427667007,
+    "darkCost": 0.03194608815440547
+  },
+  {
+    "i": 23,
+    "name": "Letter Y",
+    "errorCost": 0.0006444572258496577,
+    "darkCost": 0.02843054879167095
+  },
+  {
+    "i": 15,
+    "name": "Fedora",
+    "errorCost": 0.0006824015378657754,
+    "darkCost": 0
+  },
+  {
+    "i": 18,
+    "name": "Letter G",
+    "errorCost": 0.0006956264684476621,
+    "darkCost": 0.03896837151953958
+  },
+  {
+    "i": 13,
+    "name": "Rectangle Medium",
+    "errorCost": 0.0009177709086191158,
+    "darkCost": 0.12224552258655086
+  },
+  {
+    "i": 20,
+    "name": "Letter A",
+    "errorCost": 0.000966754530302625,
+    "darkCost": 0.03864367148233505
+  },
+  {
+    "i": 22,
+    "name": "Letter N",
+    "errorCost": 0.0010162884360648827,
+    "darkCost": 0.04431164804557708
+  },
+  {
+    "i": 12,
+    "name": "Heart",
+    "errorCost": 0.0010755260967933115,
+    "darkCost": 0
+  },
+  {
+    "i": 19,
+    "name": "Full Circle",
+    "errorCost": 0.0024143364688730753,
+    "darkCost": 0
+  },
+  {
+    "i": 11,
+    "name": "Half Circle",
+    "errorCost": 0.0024599750865009935,
+    "darkCost": 0
+  },
+  {
+    "i": 6,
+    "name": "Full Circle",
+    "role": "sun",
+    "errorCost": 0.004848701576298709,
+    "darkCost": 0
+  },
+  {
+    "i": 14,
+    "name": "Square Full",
+    "errorCost": 0.00812916772179867,
+    "darkCost": 0.08247789023400998
+  },
+  {
+    "i": 5,
+    "name": "Round Square",
+    "errorCost": 0.011845325951549883,
+    "darkCost": 0.00714394951001196
+  },
+  {
+    "i": 3,
+    "name": "Lt. Colonel",
+    "role": "bush",
+    "errorCost": 0.01300763156050116,
+    "darkCost": 0.016043886468375512
+  },
+  {
+    "i": 4,
+    "name": "Square Full",
+    "role": "ground",
+    "errorCost": 0.013405965671319067,
+    "darkCost": 0.017881095065303554
+  },
+  {
+    "i": 2,
+    "name": "Bone",
+    "role": "figure-fill",
+    "errorCost": 0.013617596548322236,
+    "darkCost": 0.23731850377429797
+  },
+  {
+    "i": 0,
+    "name": "Square Full",
+    "role": "sky",
+    "errorCost": 0.09536467222046938,
+    "darkCost": 0.0011738241401250127
+  }
+]

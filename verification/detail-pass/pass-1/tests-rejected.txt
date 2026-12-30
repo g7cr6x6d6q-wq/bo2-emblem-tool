@@ -1,0 +1,37 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { duplicateIndex, loadMaskLibrary, solveImage, thinDetailSeeds } from '../src/solver/search/engine.js';
+
+test('missing dark strokes receive narrow seeds at their actual location', () => {
+  const res = 64;
+  loadMaskLibrary({ alpha: new Uint8Array(res * res).fill(255), res, count: 1,
+    names: ['Rectangle Medium'], tabs: ['tools'] });
+  const Tp = new Float32Array(res * res * 3).fill(0.7), P = Tp.slice();
+  const Ta = new Float32Array(res * res).fill(1);
+  for (let y = 12; y < 36; y++) for (let c = 0; c < 3; c++) Tp[(y * res + 20) * 3 + c] = 0.02;
+  const opts = { layers: 32, initialLayers: new Array(32), nonUniform: true, allowFlip: true };
+  const seeds = thinDetailSeeds({ res, Tp, Ta, P }, opts, [0]);
+  assert(seeds.some(s => Math.abs(s.x - 20.5 * 300 / res) < 300 / res && Math.abs(s.rot) < 0.1 && s.sx === 0.025));
+  assert.deepEqual(thinDetailSeeds({ res, Tp, Ta, P: Tp }, opts, [0]), []);
+  assert.deepEqual(thinDetailSeeds({ res, Tp, Ta, P }, opts, []), []);
+});
+
+test('crossing strokes and mirrored curves remain separate layers',()=>{
+  const cand={shape:0,x:150,y:150,sx:0.5,sy:0.5,rot:0};
+  const stack=[{cand}];
+  assert.equal(duplicateIndex({...cand,rot:Math.PI/2},stack),-1);
+  assert.equal(duplicateIndex({...cand,sx:-0.5},stack),-1);
+  assert.equal(duplicateIndex({...cand,rot:Math.PI*2},stack),0);
+});
+
+test('continuation preserves a full layer budget and cancellation exits',async()=>{
+  const res=16;
+  loadMaskLibrary({alpha:new Uint8Array(64*64).fill(255),res:64,count:1,names:['Square Full'],tabs:['tools']});
+  const Tp=new Float32Array(res*res*3).fill(0.4),Ta=new Float32Array(res*res).fill(1);
+  const initialLayers=Array.from({length:32},()=>({name:'Square Full',x:150,y:150,rotate:0,scalex:2,scaley:2,r:0.4,g:0.4,b:0.4,alpha:1}));
+  const start=performance.now();
+  const result=await solveImage({workRes:res,Tp,Ta,layers:32,timeBudgetMs:1000,initialLayers,nonUniform:true,allowFlip:true,refine:true},()=>{},()=>true);
+  assert.equal(result.layers.length,32);
+  assert(performance.now()-start<1000);
+  assert(result.layers.every(l=>Number.isFinite(l.x) && Number.isFinite(l.alpha)));
+});

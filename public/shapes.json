@@ -1,0 +1,1835 @@
+{
+  "source": "https://github.com/505e06b2/Black-Ops-2-Emblem-Editor (docs/emblems)",
+  "generatedAt": "2026-08-07T08:07:16.082Z",
+  "count": 261,
+  "autoCount": 97,
+  "shapes": [
+    {
+      "id": "type:Letter A",
+      "name": "Letter A",
+      "category": "type",
+      "file": "Letter_A.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter B",
+      "name": "Letter B",
+      "category": "type",
+      "file": "Letter_B.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter C",
+      "name": "Letter C",
+      "category": "type",
+      "file": "Letter_C.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter D",
+      "name": "Letter D",
+      "category": "type",
+      "file": "Letter_D.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter E",
+      "name": "Letter E",
+      "category": "type",
+      "file": "Letter_E.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter F",
+      "name": "Letter F",
+      "category": "type",
+      "file": "Letter_F.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter G",
+      "name": "Letter G",
+      "category": "type",
+      "file": "Letter_G.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter H",
+      "name": "Letter H",
+      "category": "type",
+      "file": "Letter_H.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter I",
+      "name": "Letter I",
+      "category": "type",
+      "file": "Letter_I.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter J",
+      "name": "Letter J",
+      "category": "type",
+      "file": "Letter_J.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter K",
+      "name": "Letter K",
+      "category": "type",
+      "file": "Letter_K.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter L",
+      "name": "Letter L",
+      "category": "type",
+      "file": "Letter_L.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter M",
+      "name": "Letter M",
+      "category": "type",
+      "file": "Letter_M.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter N",
+      "name": "Letter N",
+      "category": "type",
+      "file": "Letter_N.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter O",
+      "name": "Letter O",
+      "category": "type",
+      "file": "Letter_O.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter P",
+      "name": "Letter P",
+      "category": "type",
+      "file": "Letter_P.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter Q",
+      "name": "Letter Q",
+      "category": "type",
+      "file": "Letter_Q.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter R",
+      "name": "Letter R",
+      "category": "type",
+      "file": "Letter_R.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter S",
+      "name": "Letter S",
+      "category": "type",
+      "file": "Letter_S.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter T",
+      "name": "Letter T",
+      "category": "type",
+      "file": "Letter_T.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter U",
+      "name": "Letter U",
+      "category": "type",
+      "file": "Letter_U.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter V",
+      "name": "Letter V",
+      "category": "type",
+      "file": "Letter_V.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter W",
+      "name": "Letter W",
+      "category": "type",
+      "file": "Letter_W.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter X",
+      "name": "Letter X",
+      "category": "type",
+      "file": "Letter_X.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter Y",
+      "name": "Letter Y",
+      "category": "type",
+      "file": "Letter_Y.png",
+      "auto": true
+    },
+    {
+      "id": "type:Letter Z",
+      "name": "Letter Z",
+      "category": "type",
+      "file": "Letter_Z.png",
+      "auto": true
+    },
+    {
+      "id": "type:Zero",
+      "name": "Zero",
+      "category": "type",
+      "file": "Zero.png",
+      "auto": true
+    },
+    {
+      "id": "type:One",
+      "name": "One",
+      "category": "type",
+      "file": "One.png",
+      "auto": true
+    },
+    {
+      "id": "type:Two",
+      "name": "Two",
+      "category": "type",
+      "file": "Two.png",
+      "auto": true
+    },
+    {
+      "id": "type:Three",
+      "name": "Three",
+      "category": "type",
+      "file": "Three.png",
+      "auto": true
+    },
+    {
+      "id": "type:Four",
+      "name": "Four",
+      "category": "type",
+      "file": "Four.png",
+      "auto": true
+    },
+    {
+      "id": "type:Five",
+      "name": "Five",
+      "category": "type",
+      "file": "Five.png",
+      "auto": true
+    },
+    {
+      "id": "type:Six",
+      "name": "Six",
+      "category": "type",
+      "file": "Six.png",
+      "auto": true
+    },
+    {
+      "id": "type:Seven",
+      "name": "Seven",
+      "category": "type",
+      "file": "Seven.png",
+      "auto": true
+    },
+    {
+      "id": "type:Eight",
+      "name": "Eight",
+      "category": "type",
+      "file": "Eight.png",
+      "auto": true
+    },
+    {
+      "id": "type:Nine",
+      "name": "Nine",
+      "category": "type",
+      "file": "Nine.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Half Circle",
+      "name": "Half Circle",
+      "category": "tools",
+      "file": "Half_Circle.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Quarter Circle",
+      "name": "Quarter Circle",
+      "category": "tools",
+      "file": "Quarter_Circle.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Half Heart",
+      "name": "Half Heart",
+      "category": "tools",
+      "file": "Half_Heart.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Cone",
+      "name": "Cone",
+      "category": "tools",
+      "file": "Cone.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Thimble",
+      "name": "Thimble",
+      "category": "tools",
+      "file": "Thimble.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Kiss",
+      "name": "Kiss",
+      "category": "tools",
+      "file": "Kiss.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Scribble",
+      "name": "Scribble",
+      "category": "tools",
+      "file": "Scribble.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Round Square",
+      "name": "Round Square",
+      "category": "tools",
+      "file": "Round_Square.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Ninja Star",
+      "name": "Ninja Star",
+      "category": "tools",
+      "file": "Ninja_Star.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Half Star",
+      "name": "Half Star",
+      "category": "tools",
+      "file": "Half_Star.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Shuriken",
+      "name": "Shuriken",
+      "category": "tools",
+      "file": "Shuriken.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Half Shuriken",
+      "name": "Half Shuriken",
+      "category": "tools",
+      "file": "Half_Shuriken.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Lamp Shade",
+      "name": "Lamp Shade",
+      "category": "tools",
+      "file": "Lamp_Shade.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Pyramid",
+      "name": "Pyramid",
+      "category": "tools",
+      "file": "Pyramid.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Half Tube",
+      "name": "Half Tube",
+      "category": "tools",
+      "file": "Half_Tube.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Tube",
+      "name": "Tube",
+      "category": "tools",
+      "file": "Tube.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Golf Flag",
+      "name": "Golf Flag",
+      "category": "tools",
+      "file": "Golf_Flag.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Tongue",
+      "name": "Tongue",
+      "category": "tools",
+      "file": "Tongue.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Broken Column",
+      "name": "Broken Column",
+      "category": "tools",
+      "file": "Broken_Column.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Visor",
+      "name": "Visor",
+      "category": "tools",
+      "file": "Visor.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Bone",
+      "name": "Bone",
+      "category": "tools",
+      "file": "Bone.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Armchair",
+      "name": "Armchair",
+      "category": "tools",
+      "file": "Armchair.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Oven Mitt",
+      "name": "Oven Mitt",
+      "category": "tools",
+      "file": "Oven_Mitt.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Wind Sock",
+      "name": "Wind Sock",
+      "category": "tools",
+      "file": "Wind_Sock.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Podium",
+      "name": "Podium",
+      "category": "tools",
+      "file": "Podium.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Pie Slice",
+      "name": "Pie Slice",
+      "category": "tools",
+      "file": "Pie_Slice.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Flashlight",
+      "name": "Flashlight",
+      "category": "tools",
+      "file": "Flashlight.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Scoop",
+      "name": "Scoop",
+      "category": "tools",
+      "file": "Scoop.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Flag Breeze",
+      "name": "Flag Breeze",
+      "category": "tools",
+      "file": "Flag_Breeze.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Flag No Wind",
+      "name": "Flag No Wind",
+      "category": "tools",
+      "file": "Flag_No_Wind.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Axe",
+      "name": "Axe",
+      "category": "tools",
+      "file": "Axe.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Fedora",
+      "name": "Fedora",
+      "category": "tools",
+      "file": "Fedora.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Rock",
+      "name": "Rock",
+      "category": "tools",
+      "file": "Rock.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Bike Ramp",
+      "name": "Bike Ramp",
+      "category": "tools",
+      "file": "Bike_Ramp.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Rock Shadow",
+      "name": "Rock Shadow",
+      "category": "tools",
+      "file": "Rock_Shadow.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Half Column",
+      "name": "Half Column",
+      "category": "tools",
+      "file": "Half_Column.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Monolith",
+      "name": "Monolith",
+      "category": "tools",
+      "file": "Monolith.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Top Hat",
+      "name": "Top Hat",
+      "category": "tools",
+      "file": "Top_Hat.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Igloo",
+      "name": "Igloo",
+      "category": "tools",
+      "file": "Igloo.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Mane",
+      "name": "Mane",
+      "category": "tools",
+      "file": "Mane.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Swoop",
+      "name": "Swoop",
+      "category": "tools",
+      "file": "Swoop.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Shield",
+      "name": "Shield",
+      "category": "tools",
+      "file": "Shield.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Paint Splash",
+      "name": "Paint Splash",
+      "category": "tools",
+      "file": "Paint_Splash.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Pillow",
+      "name": "Pillow",
+      "category": "tools",
+      "file": "Pillow.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Asterisk Full",
+      "name": "Asterisk Full",
+      "category": "tools",
+      "file": "Asterisk_Full.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Biohazard",
+      "name": "Biohazard",
+      "category": "tools",
+      "file": "Biohazard.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Curved Line",
+      "name": "Curved Line",
+      "category": "tools",
+      "file": "Curved_Line.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Smile Outline",
+      "name": "Smile Outline",
+      "category": "tools",
+      "file": "Smile_Outline.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Heart",
+      "name": "Heart",
+      "category": "tools",
+      "file": "Heart.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Ice Star",
+      "name": "Ice Star",
+      "category": "tools",
+      "file": "Ice_Star.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Triangle Wide",
+      "name": "Triangle Wide",
+      "category": "tools",
+      "file": "Triangle_Wide.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Tent",
+      "name": "Tent",
+      "category": "tools",
+      "file": "Tent.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Half Short Hair",
+      "name": "Half Short Hair",
+      "category": "tools",
+      "file": "Half_Short_Hair.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Half Mustache",
+      "name": "Half Mustache",
+      "category": "tools",
+      "file": "Half_Mustache.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Half Long Hair",
+      "name": "Half Long Hair",
+      "category": "tools",
+      "file": "Half_Long_Hair.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Full Circle",
+      "name": "Full Circle",
+      "category": "tools",
+      "file": "Full_Circle.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Circle 02",
+      "name": "Circle 02",
+      "category": "tools",
+      "file": "Circle_02.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Diamond",
+      "name": "Diamond",
+      "category": "tools",
+      "file": "Diamond.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Rectangle Medium",
+      "name": "Rectangle Medium",
+      "category": "tools",
+      "file": "Rectangle_Medium.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Square Full",
+      "name": "Square Full",
+      "category": "tools",
+      "file": "Square_Full.png",
+      "auto": true
+    },
+    {
+      "id": "tools:Treyarch",
+      "name": "Treyarch",
+      "category": "tools",
+      "file": "Treyarch.png",
+      "auto": true
+    },
+    {
+      "id": "ranks:Private 1st Class",
+      "name": "Private 1st Class",
+      "category": "ranks",
+      "file": "Private_1st_Class.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Lance Corporal",
+      "name": "Lance Corporal",
+      "category": "ranks",
+      "file": "Lance_Corporal.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Corporal",
+      "name": "Corporal",
+      "category": "ranks",
+      "file": "Corporal.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Sergeant",
+      "name": "Sergeant",
+      "category": "ranks",
+      "file": "Sergeant.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Staff Sergeant",
+      "name": "Staff Sergeant",
+      "category": "ranks",
+      "file": "Staff_Sergeant.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Gunnery Sergeant",
+      "name": "Gunnery Sergeant",
+      "category": "ranks",
+      "file": "Gunnery_Sergeant.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Master Sergeant",
+      "name": "Master Sergeant",
+      "category": "ranks",
+      "file": "Master_Sergeant.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Master Gunnery Sergeant",
+      "name": "Master Gunnery Sergeant",
+      "category": "ranks",
+      "file": "Master_Gunnery_Sergeant.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Second Lieutenant",
+      "name": "Second Lieutenant",
+      "category": "ranks",
+      "file": "Second_Lieutenant.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Lieutenant",
+      "name": "Lieutenant",
+      "category": "ranks",
+      "file": "Lieutenant.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Captain",
+      "name": "Captain",
+      "category": "ranks",
+      "file": "Captain.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Major",
+      "name": "Major",
+      "category": "ranks",
+      "file": "Major.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Lt. Colonel",
+      "name": "Lt. Colonel",
+      "category": "ranks",
+      "file": "Lt._Colonel.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Colonel",
+      "name": "Colonel",
+      "category": "ranks",
+      "file": "Colonel.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Brigadier General",
+      "name": "Brigadier General",
+      "category": "ranks",
+      "file": "Brigadier_General.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Major General",
+      "name": "Major General",
+      "category": "ranks",
+      "file": "Major_General.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Lt. General",
+      "name": "Lt. General",
+      "category": "ranks",
+      "file": "Lt._General.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:General",
+      "name": "General",
+      "category": "ranks",
+      "file": "General.png",
+      "auto": false
+    },
+    {
+      "id": "ranks:Commander",
+      "name": "Commander",
+      "category": "ranks",
+      "file": "Commander.png",
+      "auto": false
+    },
+    {
+      "id": "gear:KAP-40 Qualified",
+      "name": "KAP-40 Qualified",
+      "category": "gear",
+      "file": "KAP-40_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Tac-45 Qualified",
+      "name": "Tac-45 Qualified",
+      "category": "gear",
+      "file": "Tac-45_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:B23R Qualified",
+      "name": "B23R Qualified",
+      "category": "gear",
+      "file": "B23R_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Executioner Qualified",
+      "name": "Executioner Qualified",
+      "category": "gear",
+      "file": "Executioner_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Five-seven Qualified",
+      "name": "Five-seven Qualified",
+      "category": "gear",
+      "file": "Five-seven_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:MP7 Qualified",
+      "name": "MP7 Qualified",
+      "category": "gear",
+      "file": "MP7_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Skorpion EVO Qualified",
+      "name": "Skorpion EVO Qualified",
+      "category": "gear",
+      "file": "Skorpion_EVO_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:PDW-57 Qualified",
+      "name": "PDW-57 Qualified",
+      "category": "gear",
+      "file": "PDW-57_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Chicom CQB Qualified",
+      "name": "Chicom CQB Qualified",
+      "category": "gear",
+      "file": "Chicom_CQB_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:MSMC Qualified",
+      "name": "MSMC Qualified",
+      "category": "gear",
+      "file": "MSMC_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Vector K10 Qualified",
+      "name": "Vector K10 Qualified",
+      "category": "gear",
+      "file": "Vector_K10_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:M8A1 Qualified",
+      "name": "M8A1 Qualified",
+      "category": "gear",
+      "file": "M8A1_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:SCAR-H Qualified",
+      "name": "SCAR-H Qualified",
+      "category": "gear",
+      "file": "SCAR-H_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:AN-94 Qualified",
+      "name": "AN-94 Qualified",
+      "category": "gear",
+      "file": "AN-94_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:SWAT-556 Qualified",
+      "name": "SWAT-556 Qualified",
+      "category": "gear",
+      "file": "SWAT-556_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Type 25 Qualified",
+      "name": "Type 25 Qualified",
+      "category": "gear",
+      "file": "Type_25_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:FAL OSW Qualified",
+      "name": "FAL OSW Qualified",
+      "category": "gear",
+      "file": "FAL_OSW_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:SMR Qualified",
+      "name": "SMR Qualified",
+      "category": "gear",
+      "file": "SMR_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:M27 Qualified",
+      "name": "M27 Qualified",
+      "category": "gear",
+      "file": "M27_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:MTAR Qualified",
+      "name": "MTAR Qualified",
+      "category": "gear",
+      "file": "MTAR_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Mk 48 Qualified",
+      "name": "Mk 48 Qualified",
+      "category": "gear",
+      "file": "Mk_48_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:QBB LSW Qualified",
+      "name": "QBB LSW Qualified",
+      "category": "gear",
+      "file": "QBB_LSW_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:LSAT Qualified",
+      "name": "LSAT Qualified",
+      "category": "gear",
+      "file": "LSAT_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:HAMR Qualified",
+      "name": "HAMR Qualified",
+      "category": "gear",
+      "file": "HAMR_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Ballista Qualified",
+      "name": "Ballista Qualified",
+      "category": "gear",
+      "file": "Ballista_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:SVU-AS Qualified",
+      "name": "SVU-AS Qualified",
+      "category": "gear",
+      "file": "SVU-AS_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:DSR 50 Qualified",
+      "name": "DSR 50 Qualified",
+      "category": "gear",
+      "file": "DSR_50_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:XPR-50 Qualified",
+      "name": "XPR-50 Qualified",
+      "category": "gear",
+      "file": "XPR-50_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:R870 MCS Qualified",
+      "name": "R870 MCS Qualified",
+      "category": "gear",
+      "file": "R870_MCS_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:M1216 Qualified",
+      "name": "M1216 Qualified",
+      "category": "gear",
+      "file": "M1216_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:S12 Qualified",
+      "name": "S12 Qualified",
+      "category": "gear",
+      "file": "S12_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:KSG Qualified",
+      "name": "KSG Qualified",
+      "category": "gear",
+      "file": "KSG_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:SMAW Qualified",
+      "name": "SMAW Qualified",
+      "category": "gear",
+      "file": "SMAW_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:FHJ-18 AA Qualified",
+      "name": "FHJ-18 AA Qualified",
+      "category": "gear",
+      "file": "FHJ-18_AA_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:RPG Qualified",
+      "name": "RPG Qualified",
+      "category": "gear",
+      "file": "RPG_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Assault Shield Qualified",
+      "name": "Assault Shield Qualified",
+      "category": "gear",
+      "file": "Assault_Shield_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Crossbow Qualified",
+      "name": "Crossbow Qualified",
+      "category": "gear",
+      "file": "Crossbow_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Ballistic Knife Qualified",
+      "name": "Ballistic Knife Qualified",
+      "category": "gear",
+      "file": "Ballistic_Knife_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "gear:Peacekeeper Qualified",
+      "name": "Peacekeeper Qualified",
+      "category": "gear",
+      "file": "Peacekeeper_Qualified.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Elite Member",
+      "name": "Elite Member",
+      "category": "emblems",
+      "file": "Elite_Member.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Elite Founder",
+      "name": "Elite Founder",
+      "category": "emblems",
+      "file": "Elite_Founder.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Default Emblem",
+      "name": "Default Emblem",
+      "category": "emblems",
+      "file": "Default_Emblem.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Crushing Victory",
+      "name": "Crushing Victory",
+      "category": "emblems",
+      "file": "Crushing_Victory.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Crushing Victory ",
+      "name": "Crushing Victory ",
+      "category": "emblems",
+      "file": "Crushing_Victory_.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Crushing Victory  ",
+      "name": "Crushing Victory  ",
+      "category": "emblems",
+      "file": "Crushing_Victory_.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Crushing Victory   ",
+      "name": "Crushing Victory   ",
+      "category": "emblems",
+      "file": "Crushing_Victory_.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Crushing Victory    ",
+      "name": "Crushing Victory    ",
+      "category": "emblems",
+      "file": "Crushing_Victory_.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Shutout",
+      "name": "Shutout",
+      "category": "emblems",
+      "file": "Shutout.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Shutout ",
+      "name": "Shutout ",
+      "category": "emblems",
+      "file": "Shutout_.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Crushing Victory     ",
+      "name": "Crushing Victory     ",
+      "category": "emblems",
+      "file": "Crushing_Victory_.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Annihilation Victory",
+      "name": "Annihilation Victory",
+      "category": "emblems",
+      "file": "Annihilation_Victory.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Relentless",
+      "name": "Relentless",
+      "category": "emblems",
+      "file": "Relentless.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Triple Kill",
+      "name": "Triple Kill",
+      "category": "emblems",
+      "file": "Triple_Kill.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Avenger",
+      "name": "Avenger",
+      "category": "emblems",
+      "file": "Avenger.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Savior",
+      "name": "Savior",
+      "category": "emblems",
+      "file": "Savior.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Unstoppable",
+      "name": "Unstoppable",
+      "category": "emblems",
+      "file": "Unstoppable.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Ninja",
+      "name": "Ninja",
+      "category": "emblems",
+      "file": "Ninja.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Last Man Standing",
+      "name": "Last Man Standing",
+      "category": "emblems",
+      "file": "Last_Man_Standing.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:The Finisher",
+      "name": "The Finisher",
+      "category": "emblems",
+      "file": "The_Finisher.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Shutout Round",
+      "name": "Shutout Round",
+      "category": "emblems",
+      "file": "Shutout_Round.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Bomb Protector",
+      "name": "Bomb Protector",
+      "category": "emblems",
+      "file": "Bomb_Protector.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Interruption",
+      "name": "Interruption",
+      "category": "emblems",
+      "file": "Interruption.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Bomb Protector ",
+      "name": "Bomb Protector ",
+      "category": "emblems",
+      "file": "Bomb_Protector_.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Interruption ",
+      "name": "Interruption ",
+      "category": "emblems",
+      "file": "Interruption_.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Super Star",
+      "name": "Super Star",
+      "category": "emblems",
+      "file": "Super_Star.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Double Denied",
+      "name": "Double Denied",
+      "category": "emblems",
+      "file": "Double_Denied.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Bravo Hot",
+      "name": "Bravo Hot",
+      "category": "emblems",
+      "file": "Bravo_Hot.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Alpha Lockdown",
+      "name": "Alpha Lockdown",
+      "category": "emblems",
+      "file": "Alpha_Lockdown.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Bravo Lockdown",
+      "name": "Bravo Lockdown",
+      "category": "emblems",
+      "file": "Bravo_Lockdown.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Charlie Lockdown",
+      "name": "Charlie Lockdown",
+      "category": "emblems",
+      "file": "Charlie_Lockdown.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Synchronized Attack",
+      "name": "Synchronized Attack",
+      "category": "emblems",
+      "file": "Synchronized_Attack.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Point Man",
+      "name": "Point Man",
+      "category": "emblems",
+      "file": "Point_Man.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Zone Sweep",
+      "name": "Zone Sweep",
+      "category": "emblems",
+      "file": "Zone_Sweep.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Trick Shot",
+      "name": "Trick Shot",
+      "category": "emblems",
+      "file": "Trick_Shot.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Clean House",
+      "name": "Clean House",
+      "category": "emblems",
+      "file": "Clean_House.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Slice 'n Dice",
+      "name": "Slice 'n Dice",
+      "category": "emblems",
+      "file": "Slice_n_Dice.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Wet Work",
+      "name": "Wet Work",
+      "category": "emblems",
+      "file": "Wet_Work.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Situation Critical",
+      "name": "Situation Critical",
+      "category": "emblems",
+      "file": "Situation_Critical.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Far Sighted",
+      "name": "Far Sighted",
+      "category": "emblems",
+      "file": "Far_Sighted.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Tick Tick Boom",
+      "name": "Tick Tick Boom",
+      "category": "emblems",
+      "file": "Tick_Tick_Boom.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Pistoleer",
+      "name": "Pistoleer",
+      "category": "emblems",
+      "file": "Pistoleer.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Say Hello",
+      "name": "Say Hello",
+      "category": "emblems",
+      "file": "Say_Hello.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Headhunter",
+      "name": "Headhunter",
+      "category": "emblems",
+      "file": "Headhunter.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Sharpshooter",
+      "name": "Sharpshooter",
+      "category": "emblems",
+      "file": "Sharpshooter.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Close Quarters Expert",
+      "name": "Close Quarters Expert",
+      "category": "emblems",
+      "file": "Close_Quarters_Expert.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Counter Trapper",
+      "name": "Counter Trapper",
+      "category": "emblems",
+      "file": "Counter_Trapper.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Surprise Package",
+      "name": "Surprise Package",
+      "category": "emblems",
+      "file": "Surprise_Package.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Counter Hacker",
+      "name": "Counter Hacker",
+      "category": "emblems",
+      "file": "Counter_Hacker.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Aircraft Hunter",
+      "name": "Aircraft Hunter",
+      "category": "emblems",
+      "file": "Aircraft_Hunter.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Clean Sweep",
+      "name": "Clean Sweep",
+      "category": "emblems",
+      "file": "Clean_Sweep.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Grab n Go",
+      "name": "Grab n Go",
+      "category": "emblems",
+      "file": "Grab_n_Go.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Protected Kill",
+      "name": "Protected Kill",
+      "category": "emblems",
+      "file": "Protected_Kill.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Close Call",
+      "name": "Close Call",
+      "category": "emblems",
+      "file": "Close_Call.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Arch Nemesis",
+      "name": "Arch Nemesis",
+      "category": "emblems",
+      "file": "Arch_Nemesis.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Circus Act",
+      "name": "Circus Act",
+      "category": "emblems",
+      "file": "Circus_Act.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Found Kills",
+      "name": "Found Kills",
+      "category": "emblems",
+      "file": "Found_Kills.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Short Fuse",
+      "name": "Short Fuse",
+      "category": "emblems",
+      "file": "Short_Fuse.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:High Voltage",
+      "name": "High Voltage",
+      "category": "emblems",
+      "file": "High_Voltage.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Follow Through",
+      "name": "Follow Through",
+      "category": "emblems",
+      "file": "Follow_Through.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Stick Around",
+      "name": "Stick Around",
+      "category": "emblems",
+      "file": "Stick_Around.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Hail Mary",
+      "name": "Hail Mary",
+      "category": "emblems",
+      "file": "Hail_Mary.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Brutal Killer",
+      "name": "Brutal Killer",
+      "category": "emblems",
+      "file": "Brutal_Killer.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Fury Killer",
+      "name": "Fury Killer",
+      "category": "emblems",
+      "file": "Fury_Killer.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Frenzy Killer",
+      "name": "Frenzy Killer",
+      "category": "emblems",
+      "file": "Frenzy_Killer.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Super Killer",
+      "name": "Super Killer",
+      "category": "emblems",
+      "file": "Super_Killer.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:All Clear",
+      "name": "All Clear",
+      "category": "emblems",
+      "file": "All_Clear.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Assisted Homicide",
+      "name": "Assisted Homicide",
+      "category": "emblems",
+      "file": "Assisted_Homicide.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Backdraft",
+      "name": "Backdraft",
+      "category": "emblems",
+      "file": "Backdraft.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Guerilla Warfare",
+      "name": "Guerilla Warfare",
+      "category": "emblems",
+      "file": "Guerilla_Warfare.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Vandalism",
+      "name": "Vandalism",
+      "category": "emblems",
+      "file": "Vandalism.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Action Hero",
+      "name": "Action Hero",
+      "category": "emblems",
+      "file": "Action_Hero.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Commando",
+      "name": "Commando",
+      "category": "emblems",
+      "file": "Commando.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Perk Greed",
+      "name": "Perk Greed",
+      "category": "emblems",
+      "file": "Perk_Greed.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Danger Close",
+      "name": "Danger Close",
+      "category": "emblems",
+      "file": "Danger_Close.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Overkill",
+      "name": "Overkill",
+      "category": "emblems",
+      "file": "Overkill.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Gunfighter",
+      "name": "Gunfighter",
+      "category": "emblems",
+      "file": "Gunfighter.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Killjoy",
+      "name": "Killjoy",
+      "category": "emblems",
+      "file": "Killjoy.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Pest Control",
+      "name": "Pest Control",
+      "category": "emblems",
+      "file": "Pest_Control.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Drones Eliminated",
+      "name": "Drones Eliminated",
+      "category": "emblems",
+      "file": "Drones_Eliminated.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Dog Pound",
+      "name": "Dog Pound",
+      "category": "emblems",
+      "file": "Dog_Pound.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Down Dog",
+      "name": "Down Dog",
+      "category": "emblems",
+      "file": "Down_Dog.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Opportunistic",
+      "name": "Opportunistic",
+      "category": "emblems",
+      "file": "Opportunistic.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Maximum Payload",
+      "name": "Maximum Payload",
+      "category": "emblems",
+      "file": "Maximum_Payload.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Anti-Swatter",
+      "name": "Anti-Swatter",
+      "category": "emblems",
+      "file": "Anti-Swatter.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Threat Neutralized",
+      "name": "Threat Neutralized",
+      "category": "emblems",
+      "file": "Threat_Neutralized.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Special Delivery",
+      "name": "Special Delivery",
+      "category": "emblems",
+      "file": "Special_Delivery.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:RC Multi Bomber",
+      "name": "RC Multi Bomber",
+      "category": "emblems",
+      "file": "RC_Multi_Bomber.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Heavy Cover",
+      "name": "Heavy Cover",
+      "category": "emblems",
+      "file": "Heavy_Cover.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Thumper",
+      "name": "Thumper",
+      "category": "emblems",
+      "file": "Thumper.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Shredder",
+      "name": "Shredder",
+      "category": "emblems",
+      "file": "Shredder.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Focus Fire",
+      "name": "Focus Fire",
+      "category": "emblems",
+      "file": "Focus_Fire.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Tracker",
+      "name": "Tracker",
+      "category": "emblems",
+      "file": "Tracker.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Guide Dogs",
+      "name": "Guide Dogs",
+      "category": "emblems",
+      "file": "Guide_Dogs.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Hard Counter",
+      "name": "Hard Counter",
+      "category": "emblems",
+      "file": "Hard_Counter.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Overcooked",
+      "name": "Overcooked",
+      "category": "emblems",
+      "file": "Overcooked.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Cancelled Out",
+      "name": "Cancelled Out",
+      "category": "emblems",
+      "file": "Cancelled_Out.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Make It Rain",
+      "name": "Make It Rain",
+      "category": "emblems",
+      "file": "Make_It_Rain.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Got Your Back",
+      "name": "Got Your Back",
+      "category": "emblems",
+      "file": "Got_Your_Back.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Small Game Hunter",
+      "name": "Small Game Hunter",
+      "category": "emblems",
+      "file": "Small_Game_Hunter.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Big Game Hunter",
+      "name": "Big Game Hunter",
+      "category": "emblems",
+      "file": "Big_Game_Hunter.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Thief",
+      "name": "Thief",
+      "category": "emblems",
+      "file": "Thief.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Merciless",
+      "name": "Merciless",
+      "category": "emblems",
+      "file": "Merciless.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Ruthless",
+      "name": "Ruthless",
+      "category": "emblems",
+      "file": "Ruthless.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Hard to Kill",
+      "name": "Hard to Kill",
+      "category": "emblems",
+      "file": "Hard_to_Kill.png",
+      "auto": false
+    },
+    {
+      "id": "emblems:Invincible",
+      "name": "Invincible",
+      "category": "emblems",
+      "file": "Invincible.png",
+      "auto": false
+    }
+  ]
+}
