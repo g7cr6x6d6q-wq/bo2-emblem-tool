@@ -1,7 +1,0 @@
-import {createRequire} from 'node:module';import {readFile} from 'node:fs/promises';
-import {detectFlatScene,foliageRegion} from '../src/solver/search/flatScene.js';
-const {createCanvas,loadImage}=createRequire(import.meta.url)('C:/Users/av143/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/@napi-rs/canvas');
-const project=JSON.parse(await readFile('verification/joint/refined-example.json','utf8'));const c=createCanvas(160,160),ctx=c.getContext('2d');ctx.drawImage(await loadImage(Buffer.from(project.sourceImageDataUrl.split(',')[1],'base64')),0,0,160,160);const d=ctx.getImageData(0,0,160,160).data,Tp=new Float32Array(76800),Ta=new Float32Array(25600);
-for(let p=0;p<Ta.length;p++){Ta[p]=d[p*4+3]/255;for(let k=0;k<3;k++)Tp[p*3+k]=d[p*4+k]/255;}
-console.log('alpha',Math.min(...Ta),Ta.filter(a=>a<.98).length);let scene=detectFlatScene(Tp,Ta,160);console.log(scene&&{sky:scene.sky,ground:scene.ground,horizon:scene.horizon});if(scene){let bush=foliageRegion(Tp,160,scene);console.log(bush&&{...bush,coverage:undefined});}
-for(const [y0,y1] of [[0,53],[106,160]]){let bins=new Map();for(let y=y0;y<y1;y++)for(let x=0;x<160;x++){let p=y*160+x,rgb=[...Tp.subarray(p*3,p*3+3)],key=rgb.map(v=>Math.floor(v*8)).join(',');let b=bins.get(key)||{n:0,rgb:[0,0,0]};b.n++;rgb.forEach((v,i)=>b.rgb[i]+=v);bins.set(key,b);}console.log([...bins.values()].sort((a,b)=>b.n-a.n).slice(0,4).map(b=>({f:b.n/((y1-y0)*160),rgb:b.rgb.map(v=>v/b.n)})));}
